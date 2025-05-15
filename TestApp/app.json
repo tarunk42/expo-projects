@@ -1,0 +1,7 @@
+{
+  "name": "TestApp",
+  "slug": "TestApp",
+  "android": {
+    "package": "com.anonymous.TestApp"
+  }
+}
